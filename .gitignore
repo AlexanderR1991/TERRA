@@ -1,0 +1,13 @@
+.local/
+.env
+.env.*
+node_modules/
+*.tif
+*.tiff
+*.hgt
+*.hgt.gz
+*.las
+*.laz
+*.geojson.local
+.DS_Store
+Thumbs.db
