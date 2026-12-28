@@ -1,0 +1,94 @@
+{
+  "search": [
+    {
+      "width": 300,
+      "centres": 27224,
+      "cells": 3,
+      "clusters": 2
+    },
+    {
+      "width": 360,
+      "centres": 25920,
+      "cells": 5,
+      "clusters": 2
+    },
+    {
+      "width": 450,
+      "centres": 24332,
+      "cells": 0,
+      "clusters": 0
+    },
+    {
+      "width": 600,
+      "centres": 21900,
+      "cells": 0,
+      "clusters": 0
+    },
+    {
+      "width": 750,
+      "centres": 19312,
+      "cells": 0,
+      "clusters": 0
+    },
+    {
+      "width": 900,
+      "centres": 17152,
+      "cells": 0,
+      "clusters": 0
+    }
+  ],
+  "drops": [
+    {
+      "width": 300,
+      "metres": [
+        5,
+        42
+      ]
+    },
+    {
+      "width": 360,
+      "metres": [
+        5,
+        6
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "height": 0,
+      "cheops": 0,
+      "round": 0,
+      "square": 0
+    },
+    {
+      "height": 5,
+      "cheops": 0,
+      "round": 1,
+      "square": 0
+    },
+    {
+      "height": 10,
+      "cheops": 9,
+      "round": 1,
+      "square": 10
+    },
+    {
+      "height": 20,
+      "cheops": 36,
+      "round": 1,
+      "square": 40
+    },
+    {
+      "height": 40,
+      "cheops": 60,
+      "round": 0,
+      "square": 75
+    },
+    {
+      "height": 80,
+      "cheops": 73,
+      "round": 0,
+      "square": 92
+    }
+  ]
+}
